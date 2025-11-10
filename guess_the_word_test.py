@@ -3,6 +3,8 @@
 # EX 4
 # Exercise Assignment 4
 
+# It is working!
+
 import random
 
 class WordGuessingGame:
